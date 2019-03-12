@@ -9,10 +9,10 @@ For serialization, EmbMessenger uses a modified version of [MessagePack](https:/
 | Bool `true`       | `0xC3`          | `true`                 | `C3`                         |
 | Float `32`        | `0xCA`          | `3.14159`              | `CA 40 49 0F D0`             |
 | Error             | `0xCB`          | Param Read Error       | `CB 10`                      |
-| Unsigned Int `8`  | `0xCC`          | `0xF1`                 | `CC F1`                      |
-| Unsigned Int `16` | `0xCD`          | `0xF123`               | `CD F1 23`                   |
-| Unsigned Int `32` | `0xCE`          | `0xF1234567`           | `CE F1 23 45 67`             |
-| Unsigned Int `64` | `0xCF`          | `0xF123456789ABCDEF`   | `CF F1 23 45 67 89 AB CD EF` |
+| Unsigned Int `8`  | `0xCC`          | `241`                  | `CC F1`                      |
+| Unsigned Int `16` | `0xCD`          | `‭61731‬`                | `CD F1 23`                   |
+| Unsigned Int `32` | `0xCE`          | `‭4045620583‬`           | `CE F1 23 45 67`             |
+| Unsigned Int `64` | `0xCF`          | `17375808098319191535` | `CF F1 23 45 67 89 AB CD EF` |
 | Signed Int `8`    | `0xD0`          | `-33`                  | `D0 DF`                      |
 | Signed Int `16`   | `0xD1`          | `-3805`                | `D1 F1 23`                   |
 | Signed Int `32`   | `0xD2`          | `-249346713`           | `D2 F1 23 45 67`             |
